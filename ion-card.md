@@ -1,4 +1,4 @@
-**- Adding Background image-**
+# **- Adding Background image-**
 
 _scss:_
 ion-card {
