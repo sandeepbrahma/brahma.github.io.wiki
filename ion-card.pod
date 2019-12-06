@@ -1,3 +1,4 @@
+=pod
 # **- Adding Background image-**
 scss:
 
