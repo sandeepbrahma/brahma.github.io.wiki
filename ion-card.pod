@@ -1,5 +1,10 @@
 
 # **- Adding Background image-**
+
+All command paragraphs start with = (equals sign).
+
+To create headings 1 through 4, begin your command paragraph with =headN, where N is the number of the heading 1 through 4. For example, to make a first-order heading (the largest possible,) write =head1, then on the next line begin your paragraph that you want under the heading.
+
 scss:
 ion-card { 
 
