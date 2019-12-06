@@ -1,0 +1,9 @@
+h1. ion-card
+
+h5. centering contents and background image
+
+bc. ion-card{
+  background-image: url("https://via.placeholder.com/150/000000/FFFFFF/?text=IPaddress.net/");
+  background-repeat: no-repeat;
+  background-size:cover;
+}
