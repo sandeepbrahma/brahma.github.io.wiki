@@ -1,5 +1,4 @@
 # **- Adding Background image-**
-=format
 scss:
 
 ion-card {
