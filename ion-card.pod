@@ -1,5 +1,4 @@
 # **- Adding Background image-**
-<div style="color: red">
 =format
 scss:
 
@@ -10,5 +9,5 @@ ion-card {
   background-size: cover;   // will cover the whole card
 
 }
-=end SYNTAX block.
-</div>
+=end
+
