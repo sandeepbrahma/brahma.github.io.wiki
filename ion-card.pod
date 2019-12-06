@@ -9,5 +9,3 @@ ion-card {
   background-size: cover;   // will cover the whole card
 
 }
-
-=cut
