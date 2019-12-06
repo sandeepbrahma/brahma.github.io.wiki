@@ -9,3 +9,6 @@ scss:
   background-size: cover;   // will cover the whole card
 
 }
+
+
+Formatting text as bold, italic or code works in the S<word> syntax, where S is an abbreviation for the type of text you are trying to create. For example, B<my bold text> becomes my bold text, I<italic text> becomes italic text and C<code here()> becomes code here().
