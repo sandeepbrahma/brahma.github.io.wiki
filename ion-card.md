@@ -1,5 +1,5 @@
 # **- Adding Background image-**
-<div>
+<div style="color: red">
 scss:
 ion-card {
   background-image: url(https://via.placeholder.com/150/FFFF00/000000?Text=WebsiteBuilders.com);
