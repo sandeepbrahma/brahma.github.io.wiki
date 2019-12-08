@@ -1,9 +1,37 @@
-h1. ion-card
+h1. mat-card
 
 h5. centering contents and background image
 
-bc. ion-card{
-  background-image: url("https://via.placeholder.com/150/000000/FFFFFF/?text=IPaddress.net/");
+bc. mat-card{
+  background-image: url("https://placekitten.com/640/360");
   background-repeat: no-repeat;
   background-size:cover;
+  color: whitesmoke;
+  text-align: center;
 }
+
+
+h1. Using angular material (stackblitz)
+
+bc. 
+1- inject the dependencies 
+@angular/material
+@angular/animations
+@angular/cdk
+@tslib
+bc.add in style.css
+@import '@angular/material/prebuilt-themes/deeppurple-amber.css';
+
+bc. in app.module.ts
+import the element you want to use.
+Eg:
+import { MatCardModule } from "@angular/material";
+and add in @NgModule imports
+@NgModule({
+  imports: [BrowserModule, FormsModule, MatCardModule],
+  declarations: [AppComponent, HelloComponent],
+  bootstrap: [AppComponent]
+})
+
+
+
