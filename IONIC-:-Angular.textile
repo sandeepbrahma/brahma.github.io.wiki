@@ -12,14 +12,52 @@ $ionic start <project name> blank --type=angular
 $cd <project name>
 $code . [To open up the vscode editor]
 $ionic serve [To check if the creation of structure is running fine]
--Generate the "pages" as needed for your project-
-$ionic g page Login
--Create the needed "service" as needed for your project-
--For example: “Lets create two services which will handle everything related to authentication and data for us and also an AuthGuard service” 
-$ionic g service Services/Auth
+
+Generate the "pages" as needed for your project
+
+bc. $ionic g page Login
+$ionic g page Auth
+
+Create the needed "service" as needed for your project-
+For example: “Lets create two services which will handle everything related to authentication and data for us and also an AuthGuard service” 
+
+bc. $ionic g service Services/Auth
 $ionic g service Services/Data
 $ioinc g service Services/AuthGuard
-$
+
+Modify the routes as needed.
+Generating the application and using the generate commands do most of the work for us, as routes are automatically injected into the app-routing.module.ts file.
+In Angular 8, the syntax for lazy-loading modules has changed and it's now more aligned with the standard browser's API.
+You now need to use the dynamic import syntax to import your module in the loadChildren property of Angular Router routes.
+
+The dynamic import API is a standard browser's API introduced in modern browers. It's promise-based and gives you access to the module, from where the module's class can be called.
+
+According to v8.dev
+
+Dynamic import() introduces a new function-like form of import that unlocks new capabilities compared to static import.
+
+Since import() returns a promise, it’s possible to use async/await instead of the then-based callback style.
+
+Install *FireBase*
+
+bc. $npm install firebase --save
+
+Configure *Capacitor*
+
+bc. $ionic integration enable capacitor
+
+Change default Bundle ID of io.ionic.starter. This Bundle ID is used to identify your native iOS/Android builds. open the capacitor.config.json file in your project and change appId to something like com.brahmasa.project name.
+
+bc. $ionic build [Test if everything is fine to this point]
+
+*Add native platforms*
+
+bc. $ionic cap add ios
+$ionic cap add android
+
+Once you have added the platforms you want, you can copy over your application code and dependencies over to the native projects at any time by running:
+
+bc. $ionic cap sync
 
 
 
