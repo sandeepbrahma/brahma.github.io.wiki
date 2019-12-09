@@ -12,10 +12,13 @@ $ionic start <project name> blank --type=angular
 $cd <project name>
 $code . [To open up the vscode editor]
 $ionic serve [To check if the creation of structure is running fine]
-$
-$
-$
-$
+-Generate the "pages" as needed for your project-
+$ionic g page Login
+-Create the needed "service" as needed for your project-
+-For example: “Lets create two services which will handle everything related to authentication and data for us and also an AuthGuard service” 
+$ionic g service Services/Auth
+$ionic g service Services/Data
+$ioinc g service Services/AuthGuard
 $
 
 
