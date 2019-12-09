@@ -1,3 +1,5 @@
+h1. $ionic cap add android
+
 ✔ Copying capacitor.config.json in 1.71ms
 ✔ copy in 1.17s
 ✔ Updating iOS plugins in 10.49ms
