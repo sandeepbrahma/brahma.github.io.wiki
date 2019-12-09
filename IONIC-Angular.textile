@@ -1,0 +1,24 @@
+h1. Ionic topics
+
+h3. General scaffolding before starting an ionic project
+
+bc. install node js
+$sudo npm install -g ionic
+
+If any issues installing the latest NodeJS and uninstall ionic and re-install.
+
+bc. $sudo npm uninstall -g ionic
+$ionic start <project name> blank --type=angular
+$cd <project name>
+$code . [To open up the vscode editor]
+$ionic serve [To check if the creation of structure is running fine]
+$
+$
+$
+$
+$
+
+
+
+
+
