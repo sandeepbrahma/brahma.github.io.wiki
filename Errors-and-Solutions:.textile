@@ -7,3 +7,8 @@ h1. $ionic cap add android
 ✖ Updating iOS native dependencies with "pod install" (may take several minutes): 
 ✖ update ios: 
 [error] Error running update: [!] Unknown installation options: disable_input_output_paths.
+
+h3. Below resolved the issue
+
+bc. $pod repo update
+$sudo gem install cocoapods
