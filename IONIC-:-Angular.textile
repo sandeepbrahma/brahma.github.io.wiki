@@ -1,6 +1,4 @@
-h1. Ionic topics
-
-h3. General scaffolding before starting an ionic project
+h3. General scaffolding before starting an ionic project with *Capacitor*
 
 bc. install node js
 $sudo npm install -g ionic
