@@ -87,8 +87,7 @@ bc. $npm install cordova-plugin-facebook4 --save
 $npm install --save @ionic-native/facebook
 
 Since we are using Ionic Native, we will also need to add this plugin into the **app.module.ts** file as a provider.
-we nee Modify src/app/app.module.ts to reflect the following:
-
+we will need to Modify src/app/app.module.ts to reflect the following:
 
 bc. import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
