@@ -125,6 +125,10 @@ bc. @NgModule({
 })
 export class AppModule { }
 
+Please do run **ionic build** and **ionic cap sync** to copy over the plugins to the ios and android platform
+
+
+
 
 
 
