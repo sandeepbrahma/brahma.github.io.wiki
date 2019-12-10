@@ -59,6 +59,26 @@ Once you have added the platforms you want, you can copy over your application c
 
 bc. $ionic cap sync
 
+The default starter templates for Ionic utilise Ionic Native to handle hiding the Splash Screen and styling the Status Bar. Whilst you can still use Ionic Native and Cordova plugins inside of a Capacitor project, Capacitor provides this functionality through default APIs, so we are going to use those instead. It is also important to remember that the Cordova Splash Screen plugin is not compatible with Capacitor, so make sure that you do not install it in your project.
+
+bc. import { Component } from "@angular/core";
+import { Plugins } from "@capacitor/core";
+
+bc. const { SplashScreen, StatusBar } = Plugins;
+@Component({
+  selector: "app-root",
+  templateUrl: "app.component.html",
+  styleUrls: ["app.component.scss"]
+})
+constructor() {
+    SplashScreen.hide().catch(err => {
+      console.warn(err);
+    });
+ StatusBar.hide().catch(err => {
+      console.warn(err);
+    });
+  }
+}
 
 
 
