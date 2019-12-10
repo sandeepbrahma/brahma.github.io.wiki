@@ -80,6 +80,14 @@ constructor() {
   }
 }
 
+h3. Set up Plugins in *capacitor*
+
+Remember that when installing Cordova plugins in a Capacitor project you should install them using the *npm install* command, not with -ionic cordova plugin add-
+Examples:
+
+bc. $npm install cordova-plugin-facebook4 --save
+$npm install --save @ionic-native/facebook”
+
 
 
 
