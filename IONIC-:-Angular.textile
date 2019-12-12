@@ -42,7 +42,7 @@ bc. $npm install firebase --save
 
 Configure *Capacitor*
 
-bc. $ionic integration enable capacitor
+bc. $ionic integrations enable capacitor
 
 Change default Bundle ID of io.ionic.starter. This Bundle ID is used to identify your native iOS/Android builds. open the capacitor.config.json file in your project and change appId to something like com.brahmasa.project name.
 
