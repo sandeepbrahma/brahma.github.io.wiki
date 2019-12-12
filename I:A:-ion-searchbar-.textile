@@ -1,0 +1,64 @@
+h1. Using ion-searchbar & Filtering array
+
+h3. .ts
+
+bc. import { Component, OnInit } from '@angular/core';
+
+bc. @Component({
+  selector: 'app-about',
+  templateUrl: './about.page.html',
+  styleUrls: ['./about.page.scss'],
+})
+export class AboutPage implements OnInit {
+
+bc. players = [
+    { name: 'sandeep brahma', jerseyNumber: '10' },
+    { name: 'Leonal brahma', jerseyNumber: '9' },
+    { name: 'Leonal Messi', jerseyNumber: '10' },
+    { name: 'ballak brahma', jerseyNumber: '6' },
+    { name: 'sandeep fati', jerseyNumber: '8' },
+    { name: 'zlatan brahma', jerseyNumber: '4' },
+    { name: 'sandeep ibrahimo', jerseyNumber: '1' },
+    { name: 'dambalai karu', jerseyNumber: '10' },
+    { name: 'ronaldo  kasu', jerseyNumber: '10' },
+    { name: 'gerimi hendri', jerseyNumber: '10' }
+  ];
+ playerSelected = this.players;
+ constructor() { }
+ ngOnInit() {}
+
+bc. initializeItems() {
+    this.players = this.playerSelected;
+    console.log('in initializeItems and array is ' + this.players.length);
+  }
+
+bc.  playerSearch(ev) {
+    this.initializeItems();
+    this.players = this.players.filter((player) => {
+      return player.name.toLowerCase().indexOf(ev.target.value.toLowerCase()) > -1;
+    });
+  }
+}
+
+h3. html.
+
+bc. <ion-header>
+  <ion-toolbar>
+    <ion-title>About</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+bc. <ion-content>
+  <ion-searchbar (ionInput)="playerSearch($event)">
+  </ion-searchbar>
+  <div>
+    <ion-card color="dark" *ngFor="let player of players">
+      <ion-card-header>{{player.name}}</ion-card-header>
+      <ion-card-title>{{player.jerseyNumber}}</ion-card-title>
+      <ion-content>
+        Lorem ipsum dolor
+        praesentium voluptatum! Provident!
+      </ion-content>
+    </ion-card>
+    </div>
+</ion-content>
