@@ -40,7 +40,7 @@ bc.  playerSearch(ev) {
   }
 }
 
-h3. html.
+h3. .html
 
 bc. <ion-header>
   <ion-toolbar>
