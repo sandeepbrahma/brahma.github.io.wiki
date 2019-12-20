@@ -1,0 +1,66 @@
+h1. How to use Modal
+
+**app.module.ts**
+
+bc. import { ModalPage } from '../pages/modal/modal-page';
+@NgModule({
+  *declarations*: [
+    ModalPage,                              //=> *.ts class name*
+],
+*entryComponents*: [
+    ModalPage                              // => *.ts class name*
+],
+
+**page where you will be using the MODAL**
+
+bc. import { Component } from '@angular/core';
+import { NavController } from 'ionic-angular';
+import { ModalController } from 'ionic-angular';
+import { ModalPage } from '../modal/modal-page';  //.ts file from the MODAL
+
+bc. @Component({
+  selector: 'page-home',
+  templateUrl: 'home.html',
+  styleUrls: ['home.scss']
+})
+export class HomePage {
+  constructor(public navCtrl: NavController,public modalCtrl: ModalController) {
+}
+ openModal(){
+    let modal = this.modalCtrl.create(ModalPage);
+    modal.present();
+  }
+}
+
+**THE REAL MODAL**
+
+bc. import { Component } from '@angular/core';
+import { NavController, ViewController } from 'ionic-angular';
+import { ModalController } from 'ionic-angular';
+
+
+bc. @Component({
+  selector: 'page-modal',
+  templateUrl: 'modal.html',
+  styleUrls: ['modal.scss']
+})
+export class ModalPage {  
+  constructor(public navCtrl: NavController, public viewCtrl: ViewController) {
+  }
+  dismiss() {
+    this.viewCtrl.dismiss();
+  }
+}
+
+*.HTML*
+
+bc. <ion-content padding class="main-view">
+  <div class="overlay" (click)="dismiss()"></div>
+    <div class="modal_content">
+    <div class="circle"></div>
+    <div class="modal-content">
+    <h2>Welcome to Ionic!</h2>
+    </div>
+  </div>  
+</ion-content>
+
