@@ -1,0 +1,51 @@
+ *modal.page.html*
+bc. <ion-header>
+  <ion-toolbar>
+    <ion-title>Next Match</ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12">
+        <ion-col>
+          <ion-item>
+            <ion-icon name="calendar"></ion-icon>
+            <ion-datetime displayFormat="DDDD MMM D, YYYY" min="2019" max="2099" value="2019-12-17"></ion-datetime>
+          </ion-item>
+        </ion-col>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="12">
+        <ion-item>
+          <ion-label position="floating">Team Message</ion-label>
+          <ion-textarea rows="6"></ion-textarea>
+        </ion-item>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="12">
+        <ion-item>
+          <ion-textarea text-center rows="1" value="UBS"></ion-textarea>
+        </ion-item>
+        <ion-item>
+          <ion-textarea text-center rows="1" placeholder="Oponent"></ion-textarea>
+        </ion-item>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col>
+        <ion-button expand="block">
+          Cancel
+        </ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button expand="block">
+          Submit
+        </ion-button>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+
