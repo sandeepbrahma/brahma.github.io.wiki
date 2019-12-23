@@ -82,3 +82,63 @@ bc. ion-modal {
   // --box-shadow: 50px;
   background-color: rgb(203, 147, 185);
 }
+
+Page using the modal
+**play.page.ts**
+
+bc. import { Component, OnInit } from '@angular/core';
+import { ModalController, NavController, PopoverController } from '@ionic/angular';
+// import { InputmodalPageModule } from '../../modal/inputmodal/inputmodal.module';
+**import { InputmodalPage } from '../../modal/inputmodal/inputmodal.page';**
+import { OverlayEventDetail } from '@ionic/core';
+@Component({
+  selector: 'app-playersclear',
+  templateUrl: './playersclear.page.html',
+  styleUrls: ['./playersclear.page.scss'],
+})
+export class PlayersclearPage implements OnInit {
+  constructor(public modalController: PopoverController) { }
+  ngOnInit() {
+  }
+  async openModal() {
+    const modal: HTMLIonModalElement =
+      await this.modalController.create({
+        component: InputmodalPage,
+        //cssClass: 'modalCss',
+        cssClass: 'pop-over-style',
+        componentProps: {
+          aParameter: true,
+          otherParameter: new Date()
+        }
+      });
+    modal.onDidDismiss().then((detail: OverlayEventDetail) => {
+      if (detail !== null) {
+        console.log('The result:', detail.data);
+      }
+    });
+    await modal.present();
+  }
+}
+
+**play.module.ts**
+
+bc. import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { IonicModule } from '@ionic/angular';
+import { PlayersclearPageRoutingModule } from './playersclear-routing.module';
+import { PlayersclearPage } from './playersclear.page';
+import { InputmodalPageModule } from '../../modal/inputmodal/inputmodal.module';
+@NgModule({
+  imports: [
+    CommonModule,
+    FormsModule,
+    IonicModule,
+    PlayersclearPageRoutingModule,
+    InputmodalPageModule
+  ],
+  declarations: [PlayersclearPage]
+})
+export class PlayersclearPageModule { }
+
+
