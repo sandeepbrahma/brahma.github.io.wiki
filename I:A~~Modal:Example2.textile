@@ -1,4 +1,4 @@
- *modal.page.html*
+ *Inputmodal.page.html*
 bc. <ion-header>
   <ion-toolbar>
     <ion-title>Next Match</ion-title>
@@ -49,7 +49,7 @@ bc. <ion-header>
   </ion-grid>
 </ion-content>
 
-**modal.page.ts**
+**Inputmodal.page.ts**
 
 bc. 
 import { Component, OnInit } from '@angular/core';
