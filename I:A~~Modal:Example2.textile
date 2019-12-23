@@ -49,3 +49,36 @@ bc. <ion-header>
   </ion-grid>
 </ion-content>
 
+**modal.page.ts**
+
+bc. 
+import { Component, OnInit } from '@angular/core';
+@Component({
+  selector: 'app-inputmodal',
+  templateUrl: './inputmodal.page.html',
+  styleUrls: ['./inputmodal.page.scss'],
+})
+export class InputmodalPage implements OnInit {
+  constructor() { }
+  ngOnInit() {
+  }
+}
+
+If you want to style the popover or modal you need to do it in global.scss
+**global.scss**
+
+bc. ion-modal {
+  padding: 60px;
+  // background: red;
+  // lighting-color: saddlebrown;
+  background-color: rgb(203, 147, 185);
+  ion-content {
+    border-radius: 25px;
+  }
+}
+.pop-over-style .popover-content {
+  --min-width:  300px !important;
+  --min-height: 600px !important;
+  // --box-shadow: 50px;
+  background-color: rgb(203, 147, 185);
+}
