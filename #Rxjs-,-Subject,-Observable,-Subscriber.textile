@@ -1,0 +1,30 @@
+/**
+* in our project we don't want to pass the actual post. instead , we want to pass a copy so that no
+* one can modify the actual posts unknowingly
+*/
+
+ export class PostsService {
+  
+  public posts: Post[] = [];
+  private postUpdated = new Subject<Post[]>();
+
+  constructor() { }
+
+   getPost() {
+     // Passing a copy instead of the actual posts array
+    return [...this.posts];
+  }
+
+ //returning the observable object will will be subscribed in the calling component
+ getPostUpdateListener() {
+    return this.postUpdated.asObservable();
+  }
+
+  addPosts(title: string, content: string) {
+    console.group(title, content);
+    const post: Post = { title: title, content: content };
+    this.posts.push(post);
+    // Updating the Subject
+    this.postUpdated.next([...this.posts]);
+  }
+}
