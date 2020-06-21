@@ -25,4 +25,24 @@ addPosts(title: string, content: string) {
   }
 }
 </code></pre>
- 
+
+
+<pre><code>
+import { Subscription } from 'rxjs';
+export class PostListComponent implements OnInit, OnDestroy {
+  posts: Post[] = [];
+     private postsSub: Subscription;
+     constructor(public postService: PostsService) { }
+  ngOnInit(): void {
+    this.posts = this.postService.getPost();
+    this.postsSub = this.postService.getPostUpdateListener().subscribe((posts: Post[]) => {
+      this.posts = posts;
+    });
+  }
+
+  ngOnDestroy() {
+    this.postsSub.unsubscribe();
+  }
+
+}
+</code></pre>
