@@ -1,10 +1,11 @@
 # Sending data between two components using event Emitter.
 
 post.model.ts:
-export interface Post {
-    title: string;
-    content: string;
-}
+
+`export interface Post {`
+    `title: string;`
+    `content: string;`
+`}`
 
 /**
 *using Event Emitter. It can only be caught in the root html, as shown in the next section
