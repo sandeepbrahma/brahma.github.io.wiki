@@ -11,18 +11,18 @@ post.model.ts:
 *using Event Emitter. It can only be caught in the root html, as shown in the next section
 */
 
-import { Component, EventEmitter, Output } from '@angular/core';
-Using Event Emitter:
-@Output() postCreated = new EventEmitter<Post>();
+`import { Component, EventEmitter, Output } from '@angular/core';`
+`Using Event Emitter:`
+`@Output() postCreated = new EventEmitter<Post>();`
 
-onAddPost(form: NgForm) {
-    if (form.invalid) {
-      return;
-    }
-    this.postService.addPosts(form.value.title, form.value.content)
-    const newPost: Post = { title: form.value.title, content: form.value.content };
-    this.postCreated.emit(newPost);
-  }
+`onAddPost(form: NgForm) {`
+    `if (form.invalid) {`
+      `return;`
+    `}`
+    `this.postService.addPosts(form.value.title, form.value.content)`
+    `const newPost: Post = { title: form.value.title, content: form.value.content };`
+    `this.postCreated.emit(newPost);`
+  `}`
 
 
 /**
