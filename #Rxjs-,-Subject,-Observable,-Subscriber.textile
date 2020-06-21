@@ -33,6 +33,7 @@ export class PostListComponent implements OnInit, OnDestroy {
   posts: Post[] = [];
      private postsSub: Subscription;
      constructor(public postService: PostsService) { }
+
   ngOnInit(): void {
     this.posts = this.postService.getPost();
     this.postsSub = this.postService.getPostUpdateListener().subscribe((posts: Post[]) => {
