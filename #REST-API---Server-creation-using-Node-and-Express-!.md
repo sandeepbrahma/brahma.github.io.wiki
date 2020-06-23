@@ -66,11 +66,7 @@ Now, we update the server.js to use the Express app we just created.
 
 `app.set('port', port);`
 
-`const server = http.createServer((app) => {`
-
-    `res.end('latest server response created..')`
-
-`});`
+`const server = http.createServer(app);`
 
 `server.listen(port);`
 
