@@ -16,3 +16,5 @@ It exposes a couple of URL called paths to which you can send request to.
 
 `server.listen(process.env.PORT || 3000);`
 
+### Adding express to help us with server creation
+
