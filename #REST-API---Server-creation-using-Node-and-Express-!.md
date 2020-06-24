@@ -72,7 +72,7 @@ Now, we update the server.js to use the Express app we just created.
 
 
 
-so, now lets refine our server.js with some more features as below.
+### so, now lets refine our server.js with some more features as below.
 
 
 `const app = require("./backend/app");`
@@ -97,12 +97,15 @@ so, now lets refine our server.js with some more features as below.
     return false;
 };
 
-const onError = error => {
+`const onError = error => {`
+
     if (error.svscall !== "listen") {
+
         throw error;
+
     }
 
-    `const bind = typeof addr === "string" ? "pipe" + addr : "port" + port;`
+    const bind = typeof addr === "string" ? "pipe" + addr : "port" + port;
 
     switch (error.code) {
         case "EACCES":
@@ -120,11 +123,11 @@ const onError = error => {
 
 `const onListiening = () => {`
 
-    `const addr = server.address();`
+    const addr = server.address();
 
-    `const bind = typeof addr === "string" ? "pipe" + addr : "port " + port;`
+    const bind = typeof addr === "string" ? "pipe" + addr : "port " + port;
 
-    `debug("Listening on: " + bind);`
+    debug("Listening on: " + bind);
 
 `};`
 
