@@ -1,6 +1,7 @@
 /*
 /* in our project we don't want to pass the actual post. instead , we want to pass a copy so that no
-/* one can modify the actual posts unknowingly
+/* one can't modify the actual posts unknowingly.
+/* Modify postService.js
 /*
 <pre><code>
 import { Subject } from 'rxjs';
@@ -12,7 +13,7 @@ export class PostsService {
      // Passing a copy instead of the actual posts array
     return [...this.posts];
   }
-//returning the observable object will will be subscribed in the calling component
+//returning the observable object will will be subscribed in the calling component .
  getPostUpdateListener() {
     return this.postUpdated.asObservable();
   }
@@ -25,6 +26,8 @@ addPosts(title: string, content: string) {
   }
 }
 </code></pre>
+
+ListService.js
 
 
 <pre><code>
