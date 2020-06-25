@@ -12,7 +12,7 @@ create a file server.js.
 
 `const server = http.createServer((req, res) => {`
 
-    `res.end('latest server response created..')`
+    res.end('latest server response created..')
 
 `});`
 
