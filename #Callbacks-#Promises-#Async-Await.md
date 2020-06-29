@@ -128,4 +128,25 @@ loginuser('ed', 'bulb')
     .then(details => console.log(details))
 
 # Async/Awate > 
-Syntactical syger for Above
+Syntactical suger for Above
+
+loginuser('ed', 'bulb')
+    .then((user) => getVideos(user.email))
+    .then(videos => getVideoTitle(videos[0]))
+    .then(details => console.log(details))
+
+can be written with Async / Await as below.
+
+`async function display() {`
+
+    const user = await loginuser('ed', '21345');
+
+    const videos = await getVideos(user.email);
+
+    const details = await getVideoTitle(videos[0]);
+
+    console.log(details);
+
+}
+
+`display();`
