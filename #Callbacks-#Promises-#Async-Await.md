@@ -87,3 +87,42 @@ promise.then((user) => {
         console.log(err);
 
     })
+
+# Rewritting the first callback using promises
+
+function loginuser(email, password) {
+
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve({ email: email });
+        }, 1500);
+
+    })
+
+}
+function getVideos(email) {
+
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve(["video1", "video2", "video3",]);
+        }, 1500);
+    })
+
+}
+
+
+function getVideoTitle(videos) {
+
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('title of the video');
+        }, 1000);
+    })
+
+}
+
+
+loginuser('ed', 'bulb')
+    .then((user) => getVideos(user.email))
+    .then(videos => getVideoTitle(videos[0]))
+    .then(details => console.log(details))
