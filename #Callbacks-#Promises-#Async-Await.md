@@ -1,6 +1,63 @@
+# CallBacks
 
 
-Promises >
+`console.log('start');`
+
+`function loginuser(email, password, callback) {`
+
+    setTimeout(() => {
+
+        callback({ email: email });
+
+    }, 1500);
+
+}
+
+`function getVideos(email, callback) {`
+
+    setTimeout(() => {
+
+        callback(["video1", "video2", "video3",]);
+
+    }, 1500);
+
+}
+
+
+`function getVideoTitle(videos, callback) {`
+
+    setTimeout(() => {
+
+        callback('title of the video');
+
+    }, 1000);
+
+}
+
+const userMail = loginuser("messi.brahma@gmail.com", "234452232", (user) => {
+
+    console.log(user);
+
+    getVideos(user.email, (videos) => {
+
+        console.log(videos);
+
+        getVideoTitle(videos[0], (title) => {
+
+            console.log(title);
+
+        });
+
+    });
+
+});
+console.log(userMail);
+
+`console.log('finisher');`
+
+
+
+# Promises >
 Promises is an object that basically gives us a 'resolve' or 'reject' of asynchronous operations.
 
 `const promise = new Promise((resolve, reject) => {`
