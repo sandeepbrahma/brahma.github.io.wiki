@@ -126,3 +126,6 @@ loginuser('ed', 'bulb')
     .then((user) => getVideos(user.email))
     .then(videos => getVideoTitle(videos[0]))
     .then(details => console.log(details))
+
+# Async/Awate > 
+Syntactical syger for Above
