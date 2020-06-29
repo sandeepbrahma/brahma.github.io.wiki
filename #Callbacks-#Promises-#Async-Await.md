@@ -9,6 +9,8 @@ Promises is an object that basically gives us a 'resolve' or 'reject' of asynchr
 
         resolve({ user: "edd" });
 
+        reject(new Error("error : user not logged in "));
+
         // reject("error");
 
 
