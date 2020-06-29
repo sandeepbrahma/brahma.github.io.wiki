@@ -34,7 +34,7 @@
 
 }
 
-const userMail = loginuser("messi.brahma@gmail.com", "234452232", (user) => {
+`const userMail = loginuser("messi.brahma@gmail.com", "234452232", (user) => {`
 
     console.log(user);
 
@@ -50,8 +50,9 @@ const userMail = loginuser("messi.brahma@gmail.com", "234452232", (user) => {
 
     });
 
-});
-console.log(userMail);
+`});`
+
+`console.log(userMail);`
 
 `console.log('finisher');`
 
